@@ -1,10 +1,10 @@
 from setuptools import setup
 
 setup(
-    name='FastAPIMongoEngine',
+    name='FastAPIMongoEngineGraphQL',
     version='0.0.1',
     author='scionoftech',
-    description='FastAPIMongoEngine is a simple Python API Application',
+    description='FastAPIMongoEngineGraphQL is a simple Python API Application',
     platforms='any',
     install_requires=[
         'fastapi',
